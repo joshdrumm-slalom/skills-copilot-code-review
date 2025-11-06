@@ -148,6 +148,14 @@ section h3 {
   width: 100%;
 }
 
+.announcement-banner {
+  background-color: #256029; /* Darker green for better contrast */
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
 .activity-card {
   padding: 12px;
   border: 1px solid var(--border);
